@@ -1,0 +1,137 @@
+#MemoryManagement
+##max_number_of_octs 
+``int ngridmax;`` the max oct numbers (per process)
+
+##max_number_of_part 
+``int npartmax;`` the max particles number (per process)
+
+##mpi_buffer_size 
+``int nbuff;`` the mpi buffer size
+
+#TimestepManagement
+
+##output_frequency
+``int ndumps;``  the frequency of outputs
+
+##dt_dump 
+``REAL dt_dump;``  the physical time between 2 dumps in years
+
+if dt_dump !=0 it surpass the output_frequency parameter
+
+##max_nuber_of_steps
+``int nsteps;`` the maximal number of timesteps
+
+##time_step_max
+``  REAL dt;``  the timsestep
+##tmax_or_amax 
+``REAL tmax;``  the simulation stops at tmax : corresponds to amax in cosmo
+
+#AMRGrid
+
+##level_coarse
+``  int lcoarse;``  the coarse level
+
+##level_max
+``  int lmax;``  the max level of refinement
+
+##amr_thresh 
+``  REAL amrthresh;``  the refinement criterion (refine if mcell>amrthresh)
+
+##n_smooth 
+``  int nsmooth;``  the number of neighbour refinement steps
+
+#PoissonSolver
+
+##max_number_of_relaxation_poisson
+``  int niter;``  the maximal number of iterations for the Poisson solver
+##poisson_accuracy
+``  REAL poissonacc;`` relaxation accuracy for Poisson equation
+
+##mgrid_lmin
+``  int mgridlmin;``   coarsest level for multigrid relaxation
+
+##mgrid_nvcycles
+``  int nvcycles;``  number of vcycles for multigrid relaxation
+
+##mgrid_nsmooth 
+ ``  int nrelax;``  number of smoothing cycles
+
+#Restart
+
+##restart_snap 
+``  int nrestart;``  the restart snapshot
+
+#ThreadManagement
+
+##grav_stencil_size
+``  int gstride;``  the size of the stencil for vector based computations (gravity)
+
+##cons_stencil_size 
+``  int hstride;``  the size of the stencil for vector based computations (hydro)
+
+##max_subcycles 
+
+##nthread 
+``  int nthread;``  number of GPU threads
+
+##nstream 
+``  int nstream;``  number of GPU streams
+
+##ompthreads 
+``  int ompthread;``  numberf of OMP threads 
+
+#RadTransfert
+
+##clight
+``  REAL clight;``  speed of light in units of the real one
+
+##dens_threshold
+``  REAL denthresh;``  density threshold to turn the sources on
+
+##temp_threshold
+``  REAL tmpthresh;``  temperature threshold to turn the sources on
+
+##src_int
+``  REAL srcint;``  intensity of the sources
+
+#StarFormation
+
+##overdensity_cond 
+``  REAL overdensity_cond;`` need overdensity_cond times the mean density to begin star formation
+
+##density_cond 
+``  REAL density_cond;`` Hydrogen density (m-3)
+
+##tcar 
+``  REAL tcar;`` caracteristic time (yr)
+
+##tlife 
+``  REAL tlife;`` life time of a radiative source (yr)
+
+##mass_res 
+``  REAL mass_res;``
+
+#SuperNovae
+
+##feedback_eff
+``REAL feedback_eff;``	feedback efficiency
+
+##feedback_frac
+``  REAL feedback_frac;`` fraction of thermal feedback over kinetic feedback
+
+#Movie
+
+##lmap 9
+
+
+##xmin 0
+
+xmax 1
+
+ymin 0
+
+ymax 1
+
+zmin 0
+
+zmax 1
