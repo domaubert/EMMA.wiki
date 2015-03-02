@@ -100,10 +100,10 @@ if dt_dump !=0 it surpass the output_frequency parameter
 ``  REAL overdensity_cond;`` need overdensity_cond times the mean density to begin star formation
 
 ##density_cond 
-``  REAL density_cond;`` Hydrogen density (m-3)
+``  REAL density_cond;`` Hydrogen density (m-3) if >0 in comoving unit, if <0 in physical unit 
 
-##tcar 
-``  REAL tcar;`` caracteristic time (yr)
+##efficiency
+``  REAL tcar;`` efficiency parameter of star formation
 
 ##tlife 
 ``  REAL tlife;`` life time of a radiative source (yr)
