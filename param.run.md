@@ -121,17 +121,18 @@ if dt_dump !=0 it surpass the output_frequency parameter
 
 #Movie
 
-##lmap 9
+##lmap
+Level of projection of the output.
 
+## bounds
+xmin 
 
-##xmin 0
+xmax 
 
-xmax 1
+ymin 
 
-ymin 0
+ymax 
 
-ymax 1
+zmin 
 
-zmin 0
-
-zmax 1
+zmax 
