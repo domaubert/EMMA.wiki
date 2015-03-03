@@ -86,30 +86,41 @@ if dt_dump !=0 it surpass the output_frequency parameter
 ``  REAL clight;``  speed of light in units of the real one
 
 ##dens_threshold
-``  REAL denthresh;``  density threshold to turn the sources on
+``  REAL denthresh;``  Density threshold to turn the sources on.
+Ineffective if [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) is defined.
 
 ##temp_threshold
-``  REAL tmpthresh;``  temperature threshold to turn the sources on
+``  REAL tmpthresh;``  Temperature threshold to turn the sources on.
+Ineffective if [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) is defined.
 
 ##src_int
-``  REAL srcint;``  intensity of the sources
+``  REAL srcint;``  Intensity of the sources in photons/s/kg.
+
+if [STARBURST_(time)MYR](https://github.com/domaubert/EMMA/wiki/param.mk#starburst_timemyr) is set became the escape fraction.
 
 #StarFormation
+All the parameters in this category need [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) to be defined.
 
 ##overdensity_cond 
 ``  REAL overdensity_cond;`` need overdensity_cond times the mean density to begin star formation
 
 ##density_cond 
-``  REAL density_cond;`` Hydrogen density (m-3) if >0 in comoving unit, if <0 in physical unit 
+``  REAL density_cond;`` Physical density in number of Hydrogen atome per cubic meter (m-3)
+
+if >0 in comoving unit.
+
+if <0 in physical unit.
+
+if ==0 ineffective.
 
 ##efficiency
-``  REAL tcar;`` efficiency parameter of star formation
+``  REAL efficiency;`` efficiency parameter of star formation
 
 ##tlife 
 ``  REAL tlife;`` life time of a radiative source (yr)
 
 ##mass_res 
-``  REAL mass_res;`` 
+``  REAL mass_res;`` Resolution parameter of stars.
 
 if >=0 reference level = Lcoarse+mass_ress. (fix mass)
  
@@ -118,6 +129,7 @@ if <0 reference level = curLev-1 + |mass_ress| . (adaptative mass)
 if >100 star.mass = mass_res in solar masses.
 
 #SuperNovae
+All the parameters in this category need [SUPERNOVAE](https://github.com/domaubert/EMMA/wiki/param.mk#supernovae) to be defined.
 
 ##feedback_eff
 ``REAL feedback_eff;``	feedback efficiency
@@ -126,7 +138,7 @@ if >100 star.mass = mass_res in solar masses.
 ``  REAL feedback_frac;`` fraction of thermal feedback over kinetic feedback
 
 #Movie
-
+All the parameters in this category need [MOVIE](https://github.com/domaubert/EMMA/wiki/param.mk#movie) to be defined.
 ##lmap
 Level of projection of the output.
 
