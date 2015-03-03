@@ -109,7 +109,13 @@ if dt_dump !=0 it surpass the output_frequency parameter
 ``  REAL tlife;`` life time of a radiative source (yr)
 
 ##mass_res 
-``  REAL mass_res;``
+``  REAL mass_res;`` 
+
+if >=0 reference level = Lcoarse+mass_ress. (fix mass)
+ 
+if <0 reference level = curLev-1 + |mass_ress| . (adaptative mass)
+
+if >100 star.mass = mass_res in solar masses.
 
 #SuperNovae
 
