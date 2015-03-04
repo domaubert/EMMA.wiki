@@ -16,7 +16,7 @@
 ##dt_dump 
 ``REAL dt_dump;``  the physical time between 2 dumps in years
 
-if dt_dump !=0 it surpass the output_frequency parameter
+if dt_dump !=0 it surpass the [output_frequency](https://github.com/domaubert/EMMA/wiki/param.run#output_frequency) parameter
 
 ##max_nuber_of_steps
 ``int nsteps;`` the maximal number of timesteps
@@ -60,6 +60,8 @@ if dt_dump !=0 it surpass the output_frequency parameter
 
 ##restart_snap 
 ``  int nrestart;``  the restart snapshot
+
+if =0 start from the beginning 
 
 #ThreadManagement
 
