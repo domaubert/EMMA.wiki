@@ -109,9 +109,9 @@ All the parameters in this category need [STARS](https://github.com/domaubert/EM
 ##density_cond 
 ``  REAL density_cond;`` Physical density in number of Hydrogen atome per cubic meter (m-3)
 
-if >0 in comoving unit.
+if <0 in comoving unit (constant in code unit).
 
-if <0 in physical unit.
+if >0 in physical unit (function of a^3 in code unit).
 
 if ==0 ineffective.
 
