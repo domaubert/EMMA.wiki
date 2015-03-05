@@ -106,6 +106,8 @@ All the parameters in this category need [STARS](https://github.com/domaubert/EM
 ##overdensity_cond 
 ``  REAL overdensity_cond;`` need overdensity_cond times the mean density to begin star formation
 
+Implementation details are [here](https://github.com/domaubert/EMMA/wiki/Stars#localisation-of-star-forming-region)
+
 ##density_cond 
 ``  REAL density_cond;`` Physical density in number of Hydrogen atome per cubic meter (m-3)
 
@@ -114,6 +116,8 @@ if <0 in comoving unit (constant in code unit).
 if >0 in physical unit (function of a^3 in code unit).
 
 if ==0 ineffective.
+
+Implementation details are [here](https://github.com/domaubert/EMMA/wiki/Stars#localisation-of-star-forming-region)
 
 ##efficiency
 ``  REAL efficiency;`` efficiency parameter of star formation
@@ -129,6 +133,8 @@ if >=0 reference level = Lcoarse+mass_ress. (fix mass)
 if <0 reference level = curLev-1 + |mass_ress| . (adaptative mass)
 
 if >100 star.mass = mass_res in solar masses.
+
+Implementation details are [here](https://github.com/domaubert/EMMA/wiki/Stars#mass-resolution)
 
 #SuperNovae
 All the parameters in this category need [SUPERNOVAE](https://github.com/domaubert/EMMA/wiki/param.mk#supernovae) to be defined.
