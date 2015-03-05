@@ -1,5 +1,5 @@
 #Localisation of star forming region
-Cells are flagged like able to form stars if their density are over the threshold.
+To define where stars are allowed to formed, we use a standard recipe based on a density criterion. Cells are flagged like able to form stars if their density are over the threshold.
 
 ![](http://latex.codecogs.com/gif.latex?flag%20%3D%20%5Cbegin%7Bcases%7D%20True%2C%20%26%20%5Ctext%7Bif%20%7D%20%5Crho%20%3E%20%5Crho_%7Bthresh%7D%5C%5C%20False%2C%20%26%20%5Ctext%7Botherwise%7D%20%5Cend%7Bcases%7D)
 
@@ -19,22 +19,24 @@ With:
 
 #Quantity of star formed
 
-Poisson distribution:
-
+Then, in each cells allowed to formed stars, we need to define which quantity of gas will be converted into stars particles. We use of stochastic approach based on a Poisson distribution:
 ![](http://latex.codecogs.com/gif.latex?P%28N%29%20%3D%20%5Cfrac%7B%5Clambda%5EN%7D%7BN%21%7D%20e%5E%7B-%5Clambda%7D)
 
 Poisson parameter:
 
 ![](http://latex.codecogs.com/gif.latex?%5Clambda%20%3D%20%5Cepsilon%20%5Cfrac%7B%5Crho%20dv%7D%7Bm_%7Bstar%7D%7D%20%5Cfrac%7Bdt%7D%7Bt_*%7D)
 
-#Mass resolution
+
+##Mass resolution
 ![](http://latex.codecogs.com/gif.latex?m_%7Bstar%7D%20%3D%20%5Crho_c%20%5Cleft%28%20%5Cfrac%7B1%7D%7B2%5E%7BL&plus;res_*%7D%7D%5Cright%29%5E3)
 
 With:
 
 ![](http://latex.codecogs.com/gif.latex?%24res_*%24) is the [mass resolution parameter](https://github.com/domaubert/EMMA/wiki/param.run#mass_res).
 
-#Caracteristic time
+##Caracteristic time
+
+![](http://latex.codecogs.com/gif.latex?t_*%20%3D%20t_%7Bstar%7D%20%5Cleft%28%20%5Cfrac%7B%5Crho%7D%7B%5Crho_%7Bthresh%7D%7D%20%5Cright%29%5E%7B-1/2%7D)
 
  2.1 Gyr (Kennicutt 1998)
 
@@ -43,4 +45,3 @@ With:
  3.0 Gyr (Rasera & Teyssier 2006)
 
  3.2 Gyr (Springel & Hernquist 2003)
-
