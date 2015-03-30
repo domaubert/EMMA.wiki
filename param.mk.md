@@ -117,6 +117,8 @@ if set, SRCINT is set to. In this case [srcint](https://github.com/domaubert/EMM
 ##ACCEL_RAD_STAR
 
 ##OTSA
+"On The Spot Approximation" 
+
 
 ##HOMOSOURCE
 
