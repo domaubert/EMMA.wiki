@@ -143,7 +143,7 @@ All the parameters in this category need [SUPERNOVAE](https://github.com/domaube
 ``REAL feedback_eff;``	feedback efficiency
 
 ##feedback_frac
-``  REAL feedback_frac;`` fraction of thermal feedback over kinetic feedback
+``  REAL feedback_frac;`` fraction of kinetic feedback over thermal feedback
 
 #Movie
 All the parameters in this category need [MOVIE](https://github.com/domaubert/EMMA/wiki/param.mk#movie) to be defined.
