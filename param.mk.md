@@ -1,139 +1,140 @@
-#MAIN OPTIONS
-##PIC
+# MAIN OPTIONS
 
-##WHYDRO2
+## PIC
 
-##WGRAV
+## WHYDRO2
 
-##WRAD
+## WGRAV
 
-##WRADHYD
+## WRAD
 
-##TESTCOSMO
+## WRADHYD
 
-##STARS
+## TESTCOSMO
+
+## STARS
 Create stars under certain conditions defined in [param.run](https://github.com/domaubert/EMMA/wiki/param.run#starformation)
 
-##SUPERNOVAE
+## SUPERNOVAE
 At the end of their life, stars explode in supernovae. Parameters are [here](https://github.com/domaubert/EMMA/wiki/param.run#supernovae)
 
-##KPCLIMIT
+## KPCLIMIT
 
-##ZOOM
+## ZOOM
 
-#PRECISION OPTIONS
+# PRECISION OPTIONS
 
-##SINGLEPRECISION
+## SINGLEPRECISION
 
-#MPI OPTIONS
+# MPI OPTIONS
 
-##WMPI
+## WMPI
 
-##FLOORDT
+## FLOORDT
 
-#OPEN MP OPTIONS
+# OPEN MP OPTIONS
 
-##WOMP
+## WOMP
 
-#CUDA OPTIONS
+# CUDA OPTIONS
 
-##WCUDA_ERR
+## WCUDA_ERR
 
-##NOCOMP
+## NOCOMP
 
-#ICs OPTIONS
+# ICs OPTIONS
 
-##JUSTIC
+## JUSTIC
 
-##BULKFLOW
+## BULKFLOW
 
-##GRAFIC
+## GRAFIC
 
-##ZELDOVICH
+## ZELDOVICH
 
-##EVRARD
+## EVRARD
 
-##EDBERT
+## EDBERT
 
-##TUBE
+## TUBE
 
-##PARTN
+## PARTN
 
-##PART2
+## PART2
 
-##WRADTEST
+## WRADTEST
 
-##TESTCLUMP # RADTEST MUST BE SET
+## TESTCLUMP # RADTEST MUST BE SET
 
-##SNTEST    # RADTEST MUST BE SET
+## SNTEST    # RADTEST MUST BE SET
 Sedov test
 
-#PIC OPTIONS 
+# PIC OPTIONS 
 
-##PART_EGY
+## PART_EGY
 
-##PERFECT
+## PERFECT
 
-##AMRPART
+## AMRPART
 
-#GRAV OPTIONS
+# GRAV OPTIONS
 
-##FASTGRAV
+## FASTGRAV
 
-##ONFLYRED
+## ONFLYRED
 
-#HYDRODYNAMICS OPTIONS
+# HYDRODYNAMICS OPTIONS
 
-##RIEMANN_HLLC
+## RIEMANN_HLLC
 
-##RIEMANN_EXACT
+## RIEMANN_EXACT
 
-##PRIMITIVE
+## PRIMITIVE
 
-##DUAL_E
+## DUAL_E
 
-##NOADX
+## NOADX
 
-#RADIATION OPTIONS
+# RADIATION OPTIONS
 
-##WCHEM
+## WCHEM
 
-##S_(temperature)
+## S_(temperature)
 Source emmit black body spectrum with a temperature of (temperature). (temperature) can be set to 50000, 100000.
 
-##STARBURST_(time)MYR
+## STARBURST_(time)MYR
 Source emmit spectrum defined in [fig 7 of Starburst99](http://www.stsci.edu/science/starburst99/figs/fig7e.html)
 if set, SRCINT is set to. In this case [srcint](https://github.com/domaubert/EMMA/wiki/param.run#src_int) became the escape fraction of an emmissivity defined by the integral of [fig 7 of Starburst99](http://www.stsci.edu/science/starburst99/figs/fig7e.html) for each time. 
 (timt) in  could be: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400, 500, 600, 700, 800, 900.
 
-##COOLING
+## COOLING
 
-##UVBKG
+## UVBKG
 
-##SEMI_IMPLICIT
+## SEMI_IMPLICIT
 
-##OLDCHEMRAD
+## OLDCHEMRAD
 
-##ACCEL_RAD_STAR
+## ACCEL_RAD_STAR
 
-##OTSA
+## OTSA
 "On The Spot Approximation" 
 
 
-##HOMOSOURCE
+## HOMOSOURCE
 
-##RADSTEP
+## RADSTEP
 
-##COARSERAD
+## COARSERAD
 
-##SCHAYE
+## SCHAYE
 
-##DECREASE_EMMISIVITY_AFTER_TLIFE
+## DECREASE_EMMISIVITY_AFTER_TLIFE
 After a time [tlife](https://github.com/domaubert/EMMA/wiki/param.run#tlife) the emmissivity of source is decrease with a power law of exponent -4 to fit [fig 77 of Starburst99](http://www.stsci.edu/science/starburst99/figs/912_inst_e.html)
 
-#BOUNDARY CONDITIONS (PERIODIC BY DEFAULT)
+# BOUNDARY CONDITIONS (PERIODIC BY DEFAULT)
 
-##TRANSMISSIVE
+## TRANSMISSIVE
 TRANSZM
 
 TRANSZP
@@ -146,7 +147,7 @@ TRANSXM
 
 TRANSXP
 
-##REFLECTIVE
+## REFLECTIVE
 
 TRANS must be turned on too
 
@@ -156,12 +157,12 @@ REFYM
 
 REFZM 
 
-#OUTPUT
+# OUTPUT
 
-##WDBG
+## WDBG
 
-##MOVIE
+## MOVIE
 
-##BKP
+## BKP
 
-##MULTIFOLDER
+## MULTIFOLDER
