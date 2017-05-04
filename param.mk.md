@@ -17,7 +17,7 @@ Radiative solver with M1 enclosure.
 The radiation influence the state of the hydro.
 
 ## TESTCOSMO
-Scale factor not always 1 and function of the cosmology
+Scale factor not always 1 and function of the cosmology.
 
 ## STARS
 Create stars under certain conditions defined in [param.run](https://github.com/domaubert/EMMA/wiki/param.run#starformation)
@@ -111,19 +111,13 @@ Do the multigrid reduction on the fly
 # RADIATION OPTIONS
 
 ## WCHEM
-
-## S_(temperature)
-Source emmit black body spectrum with a temperature of (temperature). (temperature) can be set to 50000, 100000.
-
-## STARBURST_(time)MYR
-Source emmit spectrum defined in [fig 7 of Starburst99](http://www.stsci.edu/science/starburst99/figs/fig7e.html)
-if set, SRCINT is set to. In this case [srcint](https://github.com/domaubert/EMMA/wiki/param.run#src_int) became the escape fraction of an emmissivity defined by the integral of [fig 7 of Starburst99](http://www.stsci.edu/science/starburst99/figs/fig7e.html) for each time. 
-(timt) in  could be: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400, 500, 600, 700, 800, 900.
+Compute the chemistry.
 
 ## COOLING
+Compute the cooling of the gas.
 
 ## UVBKG
-UV background
+UV background.
 
 ## SEMI_IMPLICIT
 In chemical solver, use always the last state of needed variable. 
@@ -140,6 +134,9 @@ After the first star, c is set the tha one in param.run
 Take all the sources of the cube and rearange it uniformly in the volume.
 Can be usefull to compare with UV background.
 
+## NORECSOURCE
+Cut the recombination in cells with sources.
+
 ## RADSTEP
 Force the hydrodynamical solver to use the radiative time step.
 The cost of the simulation is greatly improved if activated.
@@ -153,6 +150,24 @@ Stellar formation from Schaye
 
 ## DECREASE_EMMISIVITY_AFTER_TLIFE
 After a time [tlife](https://github.com/domaubert/EMMA/wiki/param.run#tlife) the emmissivity of source is decrease with a power law of exponent -4 to fit [fig 77 of Starburst99](http://www.stsci.edu/science/starburst99/figs/912_inst_e.html)
+
+## STARS_TO_UVBKG
+
+# STARS OPTIONS
+
+## TEMPCRIT
+Temperature criterion for star formation. Currently hardcoded to 2e4K.
+
+## JEANSCRIT
+Jeans criterion for star formation.
+
+## DMULTIPLESTARS
+If a cell should create N unit mass m* of stars in one time step, it create one stars of Nm* if commented, and N stars of m* if activated
+
+## CONTINUOUSSTARS
+Each cells allowed to create stars create a star of mass calculated with the theoretical SFR.
+Useful for test, but can generate a huge amount of stars.
+
 
 # BOUNDARY CONDITIONS (PERIODIC BY DEFAULT)
 
@@ -182,9 +197,13 @@ REFZM
 # OUTPUT
 
 ## WDBG
+debug flag
 
 ## MOVIE
+Dump movie file 
 
 ## BKP
+Dump restart file
 
 ## MULTIFOLDER
+Create a folder for each timestep
