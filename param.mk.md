@@ -1,16 +1,23 @@
 # MAIN OPTIONS
 
 ## PIC
+Particle In Cell
 
 ## WHYDRO2
+Hydrodynamical solver
 
 ## WGRAV
+Gravitational solver.
+Compute the gravitational potential with a multigrid solver.
 
 ## WRAD
+Radiative solver with M1 enclosure.
 
 ## WRADHYD
+The radiation influence the state of the hydro.
 
 ## TESTCOSMO
+Scale factor not always 1 and function of the cosmology
 
 ## STARS
 Create stars under certain conditions defined in [param.run](https://github.com/domaubert/EMMA/wiki/param.run#starformation)
@@ -18,17 +25,17 @@ Create stars under certain conditions defined in [param.run](https://github.com/
 ## SUPERNOVAE
 At the end of their life, stars explode in supernovae. Parameters are [here](https://github.com/domaubert/EMMA/wiki/param.run#supernovae)
 
-## KPCLIMIT
-
 ## ZOOM
 
 # PRECISION OPTIONS
 
 ## SINGLEPRECISION
+Compute in 4 bytes precision if activated, 8bytes if commented.
 
 # MPI OPTIONS
 
 ## WMPI
+Use MPI for multiprocessor
 
 ## FLOORDT
 
@@ -45,10 +52,12 @@ At the end of their life, stars explode in supernovae. Parameters are [here](htt
 # ICs OPTIONS
 
 ## JUSTIC
+Test only the reading of IC
 
 ## BULKFLOW
 
 ## GRAFIC
+Use the GRAPHIC file format 
 
 ## ZELDOVICH
 
@@ -57,12 +66,15 @@ At the end of their life, stars explode in supernovae. Parameters are [here](htt
 ## EDBERT
 
 ## TUBE
+Shock tude
+
 
 ## PARTN
 
 ## PART2
 
 ## WRADTEST
+Stromgren sphere
 
 ## TESTCLUMP # RADTEST MUST BE SET
 
@@ -82,6 +94,7 @@ Sedov test
 ## FASTGRAV
 
 ## ONFLYRED
+Do the multigrid reduction on the fly 
 
 # HYDRODYNAMICS OPTIONS
 
@@ -110,24 +123,33 @@ if set, SRCINT is set to. In this case [srcint](https://github.com/domaubert/EMM
 ## COOLING
 
 ## UVBKG
+UV background
 
 ## SEMI_IMPLICIT
-
-## OLDCHEMRAD
-
+In chemical solver, use always the last state of needed variable. 
+ 
 ## ACCEL_RAD_STAR
+If use, set c to 1e-3 before the apparition of the first star.
+We do not need to compute the transport if their is no star.
+After the first star, c is set the tha one in param.run
 
 ## OTSA
 "On The Spot Approximation" 
 
-
 ## HOMOSOURCE
+Take all the sources of the cube and rearange it uniformly in the volume.
+Can be usefull to compare with UV background.
 
 ## RADSTEP
+Force the hydrodynamical solver to use the radiative time step.
+The cost of the simulation is greatly improved if activated.
 
 ## COARSERAD
+Do the radiative transport only on the coarse grid.
+The chemistry is still done on all level.
 
 ## SCHAYE
+Stellar formation from Schaye
 
 ## DECREASE_EMMISIVITY_AFTER_TLIFE
 After a time [tlife](https://github.com/domaubert/EMMA/wiki/param.run#tlife) the emmissivity of source is decrease with a power law of exponent -4 to fit [fig 77 of Starburst99](http://www.stsci.edu/science/starburst99/figs/912_inst_e.html)
