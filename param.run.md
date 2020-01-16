@@ -1,4 +1,4 @@
-#MemoryManagement
+-----MemoryManagement-----------
 ##max_number_of_octs 
 ``int ngridmax;`` the max oct numbers (per process)
 
