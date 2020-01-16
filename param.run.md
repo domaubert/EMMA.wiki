@@ -1,17 +1,12 @@
------MemoryManagement-----------
-##max_number_of_octs 
-``int ngridmax;`` the max oct numbers (per process)
+### MemoryManagement
 
-##max_number_of_part 
-``int npartmax;`` the max particles number (per process)
+- max_number_of_octs - ``int ngridmax;`` the max oct numbers (per process)
+- max_number_of_part  - ``int npartmax;`` the max particles number (per process)
+- mpi_buffer_size  - ``int nbuff;`` the mpi buffer size
 
-##mpi_buffer_size 
-``int nbuff;`` the mpi buffer size
+### TimestepManagement
 
-#TimestepManagement
-
-##output_frequency
-``int ndumps;``  the frequency of outputs
+- output_frequency - ``int ndumps;``  the frequency of outputs in time step
 
 ##dt_dump 
 ``REAL dt_dump;``  the physical time between 2 dumps in years
