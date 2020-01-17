@@ -50,18 +50,15 @@
 - dens_threshold - ``  REAL denthresh;``  Density threshold to turn the sources on.
 Ineffective if [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) is defined.
 - temp_threshold - ``  REAL tmpthresh;``  Temperature threshold to turn the sources off. Ineffective if [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) is defined.
-- src_int - ``  REAL srcint;``  Intensity of the sources in photons/s/kg. If [STARBURST_(time)MYR](https://github.com/domaubert/EMMA/wiki/param.mk#starburst_timemyr) is set became the escape fraction.
+- src_int - ``  REAL srcint;``  Intensity of the sources in photons/s/kg. If [STARBURST_(time)MYR](https://github.com/domaubert/EMMA/wiki/param.mk#starburst_timemyr) is set became the escape fraction. ?? what ??
+- fesc 1. - ``  REAL ?;`` Escape fraction at the stelar particle level
+- atomic_file ``file path`` 
 
-#StarFormation
+### StarFormation
 All the parameters in this category need [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) to be defined.
 
-##overdensity_cond 
-``  REAL overdensity_cond;`` need overdensity_cond times the mean density to begin star formation
-
-Implementation details are [here](https://github.com/domaubert/EMMA/wiki/Stars#localisation-of-star-forming-region)
-
-##density_cond 
-``  REAL density_cond;`` Physical density in number of Hydrogen atome per cubic meter (m-3)
+- overdensity_cond - ``  REAL overdensity_cond;`` need overdensity_cond times the mean density to begin star formation. Implementation details are [here](https://github.com/domaubert/EMMA/wiki/Stars#localisation-of-star-forming-region)
+- density_cond - ``  REAL density_cond;`` Physical density in the number of Hydrogen atoms per cubic meter (m-3)
 
 if <0 in comoving unit (constant in code unit).
 
@@ -71,14 +68,9 @@ if ==0 ineffective.
 
 Implementation details are [here](https://github.com/domaubert/EMMA/wiki/Stars#localisation-of-star-forming-region)
 
-##efficiency
-``  REAL efficiency;`` efficiency parameter of star formation
-
-##tlife 
-``  REAL tlife;`` life time of a radiative source (yr)
-
-##mass_res 
-``  REAL mass_res;`` Resolution parameter of stars.
+- efficiency - ``  REAL efficiency;`` star formation efficiency
+- tlife - ``  REAL tlife;`` lifetime of a radiative source (yr)
+- mass_res ``  REAL mass_res;`` Resolution parameter of stars.
 
 if >=0 reference level = Lcoarse+mass_ress. (fix mass)
  
@@ -88,29 +80,24 @@ if >100 star.mass = mass_res in solar masses.
 
 Implementation details are [here](https://github.com/domaubert/EMMA/wiki/Stars#mass-resolution)
 
-#SuperNovae
+### SuperNovae
 All the parameters in this category need [SUPERNOVAE](https://github.com/domaubert/EMMA/wiki/param.mk#supernovae) to be defined.
 
-##feedback_eff
-``REAL feedback_eff;``	feedback efficiency
+- feedback_eff - ``REAL feedback_eff;``	feedback efficiency
+- feedback_frac - ``  REAL feedback_frac;`` fraction of kinetic feedback over thermal feedback
+- feedback_mass_return  - ``  REAL feedback_mass_return;``
+- feddback_egy - ``  REAL feddback_egy;``
+- feedback_tlife - ``  REAL feedback_tlife;``
+- feedback_wind - ``  REAL feedback_wind;``
 
-##feedback_frac
-``  REAL feedback_frac;`` fraction of kinetic feedback over thermal feedback
-
-#Movie
+## Movie
 All the parameters in this category need [MOVIE](https://github.com/domaubert/EMMA/wiki/param.mk#movie) to be defined.
-##lmap
-Level of projection of the output.
 
-## bounds
-xmin 
-
-xmax 
-
-ymin 
-
-ymax 
-
-zmin 
-
-zmax 
+- lmap - ``  int ?;`` Level of projection of the output.
+- mode avg
+- xmin 
+- xmax 
+- ymin 
+- ymax 
+- zmin 
+- zmax 
