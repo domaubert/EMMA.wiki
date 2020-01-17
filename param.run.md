@@ -6,84 +6,51 @@
 
 ### TimestepManagement
 
-- output_frequency - ``int ndumps;``  the frequency of outputs in time step
-- dt_dump - ``REAL dt_dump;``  the physical time between 2 dumps in years if dt_dump !=0 it surpass the [output_frequency (https://github.com/domaubert/EMMA/wiki/param.run#output_frequency) parameter
+- output_frequency - ``int ndumps;`` the frequency of outputs in time step
+- dt_dump - ``REAL dt_dump;`` the physical time between 2 dumps in years if dt_dump !=0 it surpass the [output_frequency (https://github.com/domaubert/EMMA/wiki/param.run#output_frequency) parameter
 - max_nuber_of_steps - ``int nsteps;`` the maximal number of timesteps
-- time_step_max - ``  REAL dt;``  the timsestep
-- tmax_or_amax - ``REAL tmax;``  the simulation stops at tmax : corresponds to amax in cosmo
+- time_step_max - ``  REAL dt;`` the timsestep
+- tmax_or_amax - ``REAL tmax;`` the simulation stops at tmax : corresponds to amax in cosmo
 
 ### AMRGrid
 
-- level_coarse ``  int lcoarse;``  the coarse level
+- level_coarse - ``  int lcoarse;`` the coarse level
+- level_max - ``  int lmax;`` the max level of refinement
+- amr_thresh - ``  REAL amrthresh;`` the refinement criterion (refine if mcell>amrthresh)
+- n_smooth - ``  int nsmooth;`` the number of neighbor refinement steps
 
-##level_max
-``  int lmax;``  the max level of refinement
+### dm
+- dm_res - ``  int ?;``
+- dx_res - ``  int ?;``
 
-##amr_thresh 
-``  REAL amrthresh;``  the refinement criterion (refine if mcell>amrthresh)
+### PoissonSolver
 
-##n_smooth 
-``  int nsmooth;``  the number of neighbour refinement steps
+- max_number_of_relaxation_poisson - ``  int niter;`` the maximal number of iterations for the Poisson solver
+- poisson_accuracy - ``  REAL poissonacc;`` relaxation accuracy for Poisson equation
+- mgrid_lmin - ``  int mgridlmin;`` coarsest level for multigrid relaxation
+- mgrid_nvcycles - ``  int nvcycles;``  number of vcycles for multigrid relaxation
+- mgrid_nsmooth - ``  int nrelax;``  number of smoothing cycles
 
-#PoissonSolver
+### Restart
 
-##max_number_of_relaxation_poisson
-``  int niter;``  the maximal number of iterations for the Poisson solver
-##poisson_accuracy
-``  REAL poissonacc;`` relaxation accuracy for Poisson equation
+- restart_snap  - ``  int nrestart;``  the restart snapshot, if=0 start from the beginning, else, the number of the bkp folder. 
 
-##mgrid_lmin
-``  int mgridlmin;``   coarsest level for multigrid relaxation
+### ThreadManagement
 
-##mgrid_nvcycles
-``  int nvcycles;``  number of vcycles for multigrid relaxation
+- grav_stencil_size - ``  int gstride;``  the size of the stencil for vector-based computations (gravity)
+- cons_stencil_size - ``  int hstride;``  the size of the stencil for vector-based computations (hydro)
+- max_subcycles - ``  int ?;``
+- nthread - ``  int nthread;``  number of GPU threads
+- nstream - ``  int nstream;``  number of GPU streams
+- ompthreads - ``  int ompthread;``  number of OMP threads 
 
-##mgrid_nsmooth 
- ``  int nrelax;``  number of smoothing cycles
+### RadTransfert
 
-#Restart
-
-##restart_snap 
-``  int nrestart;``  the restart snapshot
-
-if =0 start from the beginning 
-
-#ThreadManagement
-
-##grav_stencil_size
-``  int gstride;``  the size of the stencil for vector based computations (gravity)
-
-##cons_stencil_size 
-``  int hstride;``  the size of the stencil for vector based computations (hydro)
-
-##max_subcycles 
-
-##nthread 
-``  int nthread;``  number of GPU threads
-
-##nstream 
-``  int nstream;``  number of GPU streams
-
-##ompthreads 
-``  int ompthread;``  numberf of OMP threads 
-
-#RadTransfert
-
-##clight
-``  REAL clight;``  speed of light in units of the real one
-
-##dens_threshold
-``  REAL denthresh;``  Density threshold to turn the sources on.
+- clight - ``  REAL clight;``  speed of light in units of the real one
+- dens_threshold - ``  REAL denthresh;``  Density threshold to turn the sources on.
 Ineffective if [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) is defined.
-
-##temp_threshold
-``  REAL tmpthresh;``  Temperature threshold to turn the sources on.
-Ineffective if [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) is defined.
-
-##src_int
-``  REAL srcint;``  Intensity of the sources in photons/s/kg.
-
-if [STARBURST_(time)MYR](https://github.com/domaubert/EMMA/wiki/param.mk#starburst_timemyr) is set became the escape fraction.
+- temp_threshold - ``  REAL tmpthresh;``  Temperature threshold to turn the sources off. Ineffective if [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) is defined.
+- src_int - ``  REAL srcint;``  Intensity of the sources in photons/s/kg. If [STARBURST_(time)MYR](https://github.com/domaubert/EMMA/wiki/param.mk#starburst_timemyr) is set became the escape fraction.
 
 #StarFormation
 All the parameters in this category need [STARS](https://github.com/domaubert/EMMA/wiki/param.mk#stars) to be defined.
