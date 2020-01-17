@@ -7,24 +7,14 @@
 ### TimestepManagement
 
 - output_frequency - ``int ndumps;``  the frequency of outputs in time step
+- dt_dump - ``REAL dt_dump;``  the physical time between 2 dumps in years if dt_dump !=0 it surpass the [output_frequency (https://github.com/domaubert/EMMA/wiki/param.run#output_frequency) parameter
+- max_nuber_of_steps - ``int nsteps;`` the maximal number of timesteps
+- time_step_max - ``  REAL dt;``  the timsestep
+- tmax_or_amax - ``REAL tmax;``  the simulation stops at tmax : corresponds to amax in cosmo
 
-##dt_dump 
-``REAL dt_dump;``  the physical time between 2 dumps in years
+### AMRGrid
 
-if dt_dump !=0 it surpass the [output_frequency](https://github.com/domaubert/EMMA/wiki/param.run#output_frequency) parameter
-
-##max_nuber_of_steps
-``int nsteps;`` the maximal number of timesteps
-
-##time_step_max
-``  REAL dt;``  the timsestep
-##tmax_or_amax 
-``REAL tmax;``  the simulation stops at tmax : corresponds to amax in cosmo
-
-#AMRGrid
-
-##level_coarse
-``  int lcoarse;``  the coarse level
+- level_coarse ``  int lcoarse;``  the coarse level
 
 ##level_max
 ``  int lmax;``  the max level of refinement
