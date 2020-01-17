@@ -19,7 +19,7 @@
 - amr_thresh - ``  REAL amrthresh;`` the refinement criterion (refine if mcell>amrthresh)
 - n_smooth - ``  int nsmooth;`` the number of neighbor refinement steps
 
-### dm
+### DM
 - dm_res - ``  int ?;``
 - dx_res - ``  int ?;``
 
