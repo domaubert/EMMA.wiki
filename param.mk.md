@@ -8,8 +8,8 @@
 - TESTCOSMO - Scale factor not always 1 and function of the cosmology.
 - STARS     - Create stars under certain conditions defined in [param.run](https://github.com/domaubert/EMMA/wiki/param.run#starformation)
 - SUPERNOVAE - At the end of their life, stars explode in supernovae. Parameters are [here](https://github.com/domaubert/EMMA/wiki/param.run#supernovae)
-- \#AGN - REMOVE ?
-- \#ZOOM - REMOVE ?
+- \#AGN - 
+- \#ZOOM - 
 
 ### PRECISION OPTIONS
 
@@ -18,31 +18,31 @@
 ### MPI OPTIONS
 
 - WMPI - Use MPI for multiprocessor
-- \#FLOORDT - ? REMOVE ?
+- \#FLOORDT - Sanity check on a ?BUG? during an all reduce on the time step
 
 ### OPEN MP OPTIONS
 
-- \#WOMP - test openMP - REMOVE ?
+- \#WOMP - test openMP
 
 ### CUDA OPTIONS
 
 - WCUDA_ERR - ?
-- \#NOCOMP - REMOVE ?
+- \#NOCOMP - test
 
 ### ICs OPTIONS
 
 - \#JUSTIC - Test only the reading of IC
-- \#BULKFLOW - REMOVE ?
+- \#BULKFLOW - Velocity drift at high redshift
 - GRAFIC - Use the GRAPHIC file format 
-- \#ZELDOVICH - REMOVE ?
-- \#EVRARD - REMOVE ?
-- EDBERT - REMOVE ?
-- \#TUBE - Shock tude - REMOVE ?
-- \#PARTN - REMOVE ?
-- \#PART2 - REMOVE ?
-- \#WRADTEST - Stromgren sphere - REMOVE ?
-- \#TESTCLUMP # RADTEST MUST BE SET - REMOVE ?
-- \#SNTEST    # RADTEST MUST BE SET Sedov test - REMOVE ?
+- \#ZELDOVICH - test zeldovich
+- \#EVRARD - test
+- EDBERT - test
+- \#TUBE - Shock tude 
+- \#PARTN - test
+- \#PART2 - test
+- \#WRADTEST - Stromgren sphere 
+- \#TESTCLUMP # RADTEST MUST BE SET 
+- \#SNTEST    # RADTEST MUST BE SET Sedov test
 
 ### PIC OPTIONS 
 
