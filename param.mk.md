@@ -31,12 +31,15 @@
 
 ### ICs OPTIONS
 
-- \#JUSTIC - Test only the reading of IC
-- \#BULKFLOW - Velocity drift at high redshift
 - GRAFIC - Use the GRAPHIC file format 
+- SPLIT - read MPI formated GRAFIC files
+- EMMAZELDO - Perform Zeldovich 
+- \#BULKFLOW - Velocity drift at high redshift
+
+- \#JUSTIC - Test only the reading of IC
 - \#ZELDOVICH - test zeldovich
 - \#EVRARD - test
-- EDBERT - test
+- \#EDBERT - test
 - \#TUBE - Shock tude 
 - \#PARTN - test
 - \#PART2 - test
